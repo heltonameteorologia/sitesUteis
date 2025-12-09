@@ -32,6 +32,11 @@
             padding-left: 20px;
         }
 
+        .links-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+        }
+
         a {
             color: #007bff;
             text-decoration: none;
@@ -46,7 +51,7 @@
 
     <div class="categoria">
         <h2>🌐 Geral</h2>
-        <ul>
+        <ul class="links-grid">
             <li><a href="https://google.com" target="_blank">Google</a></li>
             <li><a href="https://youtube.com" target="_blank">YouTube</a></li>
             <li><a href="https://drive.google.com/drive/my-drive?hl=pt-br" target="_blank">Drive</a></li>
@@ -56,7 +61,7 @@
 
     <div class="categoria">
         <h2>💻 Programação</h2>
-        <ul>
+        <ul class="links-grid">
             <li><a href="https://github.com" target="_blank">GitHub</a></li>
             <li><a href="https://code.visualstudio.com" target="_blank">VS Code</a></li>
             <li><a href="https://vscode.dev/?vscode-lang=pt-br" target="_blank">VS Code Web</a></li>
